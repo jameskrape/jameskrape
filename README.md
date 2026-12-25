@@ -34,19 +34,72 @@ Data and analytics by day. The rest of the time I build data tools, AI experimen
 
 The résumé lives on **[LinkedIn](https://www.linkedin.com/in/jameskrape)**.
 
-**Jump to:** [Casebook](#user-content-casebook) · [FlightOps Intelligence](#user-content-flightops-intelligence) · [Workshop Injury Intelligence](#user-content-workshop-injury-intelligence) · [Fly Golf](#user-content-fly-golf) · [Blink Light](#user-content-blink-light) · [My homelab](#user-content-my-homelab) · [AnalystOS](#user-content-analystos) · [Tierboard](#user-content-tierboard) · [Lumber Cut Planner](#user-content-lumber-cut-planner) · [Hearth](#user-content-hearth) · [AgentTape](#user-content-agenttape)
+**Jump to:** [Casebook](#user-content-casebook) · [Workshop Planner](#user-content-workshop-planner) · [Lumber Cut Planner](#user-content-lumber-cut-planner) · [Tierboard](#user-content-tierboard) · [ez-md](#user-content-ez-md) · [FlightOps Intelligence](#user-content-flightops-intelligence) · [Workshop Injury Intelligence](#user-content-workshop-injury-intelligence) · [Hearth](#user-content-hearth) · [My homelab](#user-content-my-homelab) · [Blink Light](#user-content-blink-light) · [Fly Golf](#user-content-fly-golf) · [AnalystOS](#user-content-analystos) · [AgentTape](#user-content-agenttape)
 
-## Data and analytics
+## Tools
 
 ### [Casebook](https://github.com/jameskrape/casebook)
 
-<a href="https://github.com/jameskrape/casebook"><img src="assets/casebook.jpg" width="100%" alt="Casebook title card: the line 'Evidence your agents can't forget. Claims only you can verify.' beside a fictional case about a Northeast margin decline"></a>
+<a href="https://github.com/jameskrape/casebook"><img src="assets/casebook.jpg" width="100%" alt="Casebook title card: the line 'Your AI gives you possible causes. You check which are true.' beside a made-up question about why calls went up 30% in October, with its answer, '2 of 9 sources checked by you', and three findings labelled You checked this, Sources disagree and Ruled out"></a>
 
-**Evidence your agents can't forget, claims only you can verify.**
+**Your AI gives you possible causes. You check which are true.**
 
-AI findings become a case you can explain and fact-check later, across sessions and AI clients, with everything kept on your own computer.
+Casebook keeps each finding next to the report, email or person it came from. You check the sources, and the answer you share shows which ones you checked. It's free and runs on your own computer.
 
 **[Download](https://github.com/jameskrape/casebook/releases)**&emsp;[Source](https://github.com/jameskrape/casebook)&emsp;<sub>`Go` `MCP` `AI agents` `desktop app`</sub>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://jameskrape.github.io/workshop-planner/"><img src="assets/workshop-planner.jpg" width="100%" alt="Workshop Planner title card: the line 'Know the layout works before you move the 300 lb cabinet' beside a floor plan of a garage with a sedan, table saw and workbench, and a warning that the workbench blocks 2 feet of the table saw's outfeed clearance"></a>
+
+### [Workshop Planner](https://github.com/jameskrape/workshop-planner)
+
+Find out the bench blocks the table saw before you move it. Draw your garage to the sixteenth of an inch, place the tools and the car, and see every clearance the layout breaks. When a layout holds up, it gives you the order to move things in.
+
+**[Live demo](https://jameskrape.github.io/workshop-planner/)**&emsp;[Source](https://github.com/jameskrape/workshop-planner)&emsp;<sub>`woodworking` `2D and 3D` `TypeScript`</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://jameskrape.github.io/lumber-cut-planner/"><img src="assets/lumber-cut-planner.jpg" width="100%" alt="Lumber Cut Planner: a sheet of birch plywood laid out as a cut plan, with red dots marking the cuts"></a>
+
+### [Lumber Cut Planner](https://github.com/jameskrape/lumber-cut-planner)
+
+Tell it the plywood and boards you have and the parts you need. It lays out cuts a table saw can actually make, edge to edge with the blade kerf taken out, numbers them in the order you'll make them, and points out the offcuts worth keeping. It keeps working offline once loaded.
+
+**[Live demo](https://jameskrape.github.io/lumber-cut-planner/)**&emsp;[Source](https://github.com/jameskrape/lumber-cut-planner)&emsp;<sub>`woodworking` `cut optimization` `offline web app`</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://jameskrape.github.io/tierboard/"><img src="assets/tierboard.jpg" width="100%" alt="Tierboard: a pizza tier list with S, A, B and F tiers, one card mid-drag"></a>
+
+### [Tierboard](https://github.com/jameskrape/tierboard)
+
+Someone at lunch says "let's rank every pizza place in town." Paste a list, drag it into tiers, share a link: fast enough to finish before the conversation moves on. Voting, presentation mode and PNG export stay a keystroke away. No login, no backend.
+
+**[Live demo](https://jameskrape.github.io/tierboard/)**&emsp;[Source](https://github.com/jameskrape/tierboard)&emsp;<sub>`TypeScript` `no backend`</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/jameskrape/ez-md"><img src="assets/ez-md.jpg" width="100%" alt="ez-md title card: the line 'Type on the finished page' beside the editor window, where a launch checklist's table is being edited one cell at a time"></a>
+
+### [ez-md](https://github.com/jameskrape/ez-md)
+
+A small Markdown editor for Windows that lets you type on the finished page. Tables edit cell by cell, and one line of JSON switches the whole layout. Native Rust, one exe of about 9 MB. It's the one I use.
+
+**[Download](https://github.com/jameskrape/ez-md/releases/latest)**&emsp;[Source](https://github.com/jameskrape/ez-md)&emsp;<sub>`Rust` `Markdown` `Windows`</sub>
+
+</td>
+</tr>
+</table>
+
+## Dashboards
 
 <table>
 <tr>
@@ -75,6 +128,45 @@ What actually sends people from the workshop to the ER. Twenty years of U.S. eme
 </tr>
 </table>
 
+## My setup
+
+### [Hearth](https://github.com/jameskrape/hearth)
+
+<a href="https://github.com/jameskrape/hearth"><img src="assets/hearth.jpg" width="100%" alt="Hearth title card: the line 'A quiet, colorful home screen for Fire TV and Android TV, built for the remote' beside a TV home screen with a clock over a dusk landscape, above a row of app tiles labelled Demo"></a>
+
+**The home screen on my own TV.**
+
+A quiet, colorful launcher for Fire TV and Android TV, with animated scenes and remote-first navigation. Your apps in your order, and no ads, recommendations, accounts or analytics.
+
+**[Download](https://github.com/jameskrape/hearth/releases/latest)**&emsp;[Source](https://github.com/jameskrape/hearth)&emsp;<sub>`Kotlin` `Android TV` `Fire TV`</sub>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/jameskrape/homelab-public"><img src="assets/homelab.jpg" width="100%" alt="My Homelab: one retired desktop running apps, games and experiments"></a>
+
+### [My homelab](https://github.com/jameskrape/homelab-public)
+
+A retired desktop running Proxmox: everyday apps, game servers for friends, and a sandbox for experiments. Written as a guide for someone who has never run a server, backups and restores included.
+
+**[Source](https://github.com/jameskrape/homelab-public)**&emsp;<sub>`Proxmox` `self-hosting` `guide`</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/jameskrape/blink-light"><img src="assets/blink-light.jpg" width="100%" alt="Blink Light: a blink(1) USB light glowing from a laptop port"></a>
+
+### [Blink Light](https://github.com/jameskrape/blink-light)
+
+A USB light that knows what my day is doing. It glows red while I'm in a meeting, flashes gold two minutes before standup, breathes blue when an AI coding agent finishes, and thumps orange-red when a GitHub Actions run I started fails.
+
+**[Source](https://github.com/jameskrape/blink-light)**&emsp;<sub>`Python` `hardware` `AI agents`</sub>
+
+</td>
+</tr>
+</table>
+
 ## Experiments
 
 ### [Fly Golf](https://github.com/jameskrape/fly-golf)
@@ -91,76 +183,13 @@ Fly Golf takes the reconstructed wiring of a real male fruit fly's brain and ner
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/jameskrape/blink-light"><img src="assets/blink-light.jpg" width="100%" alt="Blink Light: a blink(1) USB light glowing from a laptop port"></a>
-
-### [Blink Light](https://github.com/jameskrape/blink-light)
-
-A USB light that knows what my day is doing. It glows red while I'm in a meeting, flashes gold two minutes before standup, breathes blue when an AI coding agent finishes, and thumps orange-red when a GitHub Actions run I started fails.
-
-**[Source](https://github.com/jameskrape/blink-light)**&emsp;<sub>`Python` `hardware` `AI agents`</sub>
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://github.com/jameskrape/homelab-public"><img src="assets/homelab.jpg" width="100%" alt="My Homelab: one retired desktop running apps, games and experiments"></a>
-
-### [My homelab](https://github.com/jameskrape/homelab-public)
-
-A retired desktop running Proxmox: everyday apps, game servers for friends, and a sandbox for experiments. Written as a guide for someone who has never run a server, backups and restores included.
-
-**[Source](https://github.com/jameskrape/homelab-public)**&emsp;<sub>`Proxmox` `self-hosting` `guide`</sub>
-
-</td>
-</tr>
-</table>
-
-## Everyday tools
+<a href="https://github.com/jameskrape/analystos"><img src="assets/analystos.jpg" width="100%" alt="AnalystOS with generated demo data: the question 'We made our sales number last quarter, but we missed our target for net profit. What happened?' above a waterfall from a $3.79M operating profit plan to $1.93M actual. Only the larger bars carry a driver label. A line below reads residual $0.00."></a>
 
 ### [AnalystOS](https://github.com/jameskrape/analystos)
 
-<a href="https://github.com/jameskrape/analystos"><img src="assets/analystos.jpg" width="100%" alt="AnalystOS with generated demo data: the question 'We made our sales number last quarter, but we missed our target for net profit. What happened?' above a waterfall from a $3.79M operating profit plan to $1.93M actual. Only the larger bars carry a driver label. A line below reads residual $0.00."></a>
-
-**Ask why a number moved; get an answer where every figure links back to its SQL.**
-
-A dashboard shows what happened. Working out why is still an analyst's afternoon. AnalystOS makes that method executable: ask "we made our sales number, but missed our target for net profit; what happened?" and it proposes a plan you can edit, runs it as SQL, and returns a tree of findings. In the made-up demo company, a $1.86M profit miss is attributed to supplier costs, contractor discounts, freight and overtime. It runs locally, and it needs no API key.
+Ask why a number moved, and get an answer where every figure links back to its SQL. It started as a test of how big a system I could get out of Claude. The company in the demo is made up.
 
 **[Source](https://github.com/jameskrape/analystos)**&emsp;<sub>`analytics` `semantic layer` `SQL` `Python` `TypeScript`</sub>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://jameskrape.github.io/tierboard/"><img src="assets/tierboard.jpg" width="100%" alt="Tierboard: a pizza tier list with S, A, B and F tiers, one card mid-drag"></a>
-
-### [Tierboard](https://github.com/jameskrape/tierboard)
-
-Someone at lunch says "let's rank every pizza place in town." Paste a list, drag it into tiers, share a link: fast enough to finish before the conversation moves on. Voting, presentation mode and PNG export stay a keystroke away. No login, no backend.
-
-**[Live demo](https://jameskrape.github.io/tierboard/)**&emsp;[Source](https://github.com/jameskrape/tierboard)&emsp;<sub>`TypeScript` `no backend`</sub>
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://jameskrape.github.io/lumber-cut-planner/"><img src="assets/lumber-cut-planner.jpg" width="100%" alt="Lumber Cut Planner: a sheet of birch plywood laid out as a cut plan, with red dots marking the cuts"></a>
-
-### [Lumber Cut Planner](https://github.com/jameskrape/lumber-cut-planner)
-
-Tell it the plywood and boards you have and the parts you need. It lays out cuts a table saw can actually make, edge to edge with the blade kerf taken out, numbers them in the order you'll make them, and points out the offcuts worth keeping. It keeps working offline once loaded.
-
-**[Live demo](https://jameskrape.github.io/lumber-cut-planner/)**&emsp;[Source](https://github.com/jameskrape/lumber-cut-planner)&emsp;<sub>`woodworking` `cut optimization` `offline web app`</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://github.com/jameskrape/hearth"><img src="assets/hearth.jpg" width="100%" alt="Hearth title card: the line 'A quiet, colorful home screen for Fire TV and Android TV, built for the remote' beside a TV home screen with a clock over a dusk landscape, above a row of app tiles labelled Demo"></a>
-
-### [Hearth](https://github.com/jameskrape/hearth)
-
-A quiet, colorful home screen for Fire TV and Android TV, with animated scenes and remote-first navigation. Your apps in your order, and no ads, recommendations, accounts or analytics.
-
-**[Source](https://github.com/jameskrape/hearth)**&emsp;<sub>`Kotlin` `Android TV` `Fire TV`</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -169,7 +198,7 @@ A quiet, colorful home screen for Fire TV and Android TV, with animated scenes a
 
 ### [AgentTape](https://github.com/jameskrape/agent-tape)
 
-Did your coding agent really read the lines it cites? Agents record findings with their evidence, and AgentTape checks each citation against its own recording of the run. A matching quote shows the lines were in what the agent read, not that its conclusion is right. It runs locally and checks Claude Code findings today. Version 0.1.0, unreleased.
+Did your coding agent really read the lines it cites? AgentTape records the run and checks each citation against the recording. It's a version 0.1 take on something I think about a lot: how you check an agent's work.
 
 **[Source](https://github.com/jameskrape/agent-tape)**&emsp;<sub>`Python` `AI agents` `MCP` `Claude Code`</sub>
 
@@ -180,7 +209,6 @@ Did your coding agent really read the lines it cites? Agents record findings wit
 <!-- BEGIN:repos -->
 ## Elsewhere on GitHub
 
-- **[workshop-planner](https://github.com/jameskrape/workshop-planner)**: Plan your garage or workshop to the sixteenth of an inch in the browser: clearances, vehicle fit, layout comparison, 3D, printable plans and a move plan.<br><sub>TypeScript · updated 2026-12-18</sub>
 - **[email-signature](https://github.com/jameskrape/email-signature)**: Create email signatures with hosted images, contact links, live preview, and HTML export. No build step.<br><sub>JavaScript · updated 2026-12-16</sub>
 - **[claude-code-speedometer](https://github.com/jameskrape/claude-code-speedometer)**: Claude Code plugin: your usage windows and context as a gauge cluster beside the chat<br><sub>TypeScript · updated 2026-12-16</sub>
 <!-- END:repos -->
