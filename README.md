@@ -209,6 +209,9 @@ Did your coding agent really read the lines it cites? AgentTape records the run 
 <!-- BEGIN:repos -->
 ## Elsewhere on GitHub
 
+- **[lubbock-home-values-2023](https://github.com/jameskrape/lubbock-home-values-2023)**: Mapping and forecasting Lubbock home values to decide where to buy, using Zillow data.<br><sub>Python · updated 2026-12-26</sub>
+- **[schedule-wrecker](https://github.com/jameskrape/schedule-wrecker)**: A Java Swing homework calendar, built in 2019 for a college project management class.<br><sub>Java · updated 2026-12-26</sub>
+- **[flappy-bird-java](https://github.com/jameskrape/flappy-bird-java)**: A Flappy Bird clone in Java Swing, written in 2017 as a high school final project.<br><sub>Java · updated 2026-12-26</sub>
 - **[email-signature](https://github.com/jameskrape/email-signature)**: Create email signatures with hosted images, contact links, live preview, and HTML export. No build step.<br><sub>JavaScript · updated 2026-12-16</sub>
 - **[claude-code-speedometer](https://github.com/jameskrape/claude-code-speedometer)**: Claude Code plugin: your usage windows and context as a gauge cluster beside the chat<br><sub>TypeScript · updated 2026-12-16</sub>
 <!-- END:repos -->
